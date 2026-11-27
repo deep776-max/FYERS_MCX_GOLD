@@ -1,0 +1,2 @@
+run_name,ticker,symbol,rounding_multiple,index_available,futures_available,lowest_strike,highest_strike,timeframes
+MCX_GOLD_20261127_183606,GOLD,GOLD,500,False,True,112000,175500,5S|1|5|60|1D
